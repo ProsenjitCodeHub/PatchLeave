@@ -4,7 +4,7 @@
 
 Title: On evolutionary stability of heuristic patch-leaving strategies of foragers
 
-This archive contains the numerical codes used to generate the results and figures presented in the manuscript submitted to *Proceedings of the Royal Society B*.
+This archive contains the numerical codes used to generate the results and figures presented in the manuscript submitted to PLOS Computational Biology.
 
 ---
 
