@@ -15,13 +15,14 @@ The simulations were performed using Python 3.
 Required packages:
 
 * numpy
-* scipy
+* numba 
 * matplotlib
-* numba (if applicable)
+* multiprocessing (if applicable)
+
 
 These packages can be installed using:
 
-pip install numpy scipy matplotlib numba
+pip install numpy numba matplotlib multiprocessing
 
 ---
 
@@ -41,7 +42,7 @@ source_code/
 
 ## Figure Descriptions
 
-### Figure 2: Optimal gain-rate curves
+### Figure 2: enregry gain curve to find the optimal parameter value
 
 This folder contains the code used to compute and plot the long-term gain rate of different patch-leaving strategies as a function of their strategy parameters.
 
@@ -52,7 +53,7 @@ Subfolders:
 * FN/ : Fixed Number of Captures strategy
 * FT/ : Fixed Residence Time strategy
 
-These subfolders contain the simulation and plotting codes used to generate Figure 2 of the manuscript.
+These subfolders contain the simulation and plotting codes alongwith the datas used to generate Figure 2 of the manuscript.
 
 ---
 
@@ -67,7 +68,7 @@ Subfolders:
 * FN_competition_effect/
 * FT_competition_effect/
 
-These folders contain simulations of homogeneous populations consisting of Giving-Up Time, Marginal Value Theorem, Fixed Number of Captures, and Fixed Residence Time strategists, respectively.
+These folders contain simulations of homogeneous populations consisting of Giving-Up Time, Marginal Value Theorem, Fixed Number of Captures, and Fixed Residence Time strategists, respectively for different food distribution within patches across habitat.
 
 ---
 
