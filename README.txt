@@ -79,9 +79,9 @@ The scripts in this folder generate the results presented in Figure 4 of the man
 
 Subfolders:
 
-* Optimal_Ef_Es/: Contains the simulations used to determine the optimal strategy threshold for each ((E_F,E_S)) parameter pair under the different food distributions considered in the study.
+* Optimal_F_E^ser/: Contains the simulations used to determine the optimal strategy threshold for each ((F,E^ser)) parameter pair under the different food distributions considered in the study.
 
-* ESS/: Contains the invasion-analysis simulations used to evaluate the evolutionary stability of the Marginal Value Theorem (MVT) strategy against alternative heuristic patch-leaving strategies across different (E_F,E_S) parameter combinations and food distributions.
+* ESS/: Contains the invasion-analysis simulations used to evaluate the evolutionary stability of the Marginal Value Theorem (MVT) strategy against alternative heuristic patch-leaving strategies across different (F,E^ser) parameter combinations and food distributions.
 
 ---
 
