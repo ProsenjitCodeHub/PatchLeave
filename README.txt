@@ -6,7 +6,6 @@ Title: On evolutionary stability of heuristic patch-leaving strategies of forage
 
 This archive contains the numerical codes used to generate the results and figures presented in the manuscript submitted to PLOS Computational Biology.
 
----
 
 ## Software Requirements
 
