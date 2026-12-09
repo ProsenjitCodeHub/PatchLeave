@@ -614,5 +614,5 @@ if __name__ == "__main__":
                 np.savetxt(f"Detailed_rates_MVT_{H}_{tag}_partial.txt", np.array(details), header=details_header)
 
     np.savetxt(f"Invasion_results_MVT_{H}_{tag}.txt", np.array(summary), header=summary_header)
-    np.savetxt(f"Detailed_rates_MVT_{H}_{tag}.txt", np.array(details), header=details_header)
+    # np.savetxt(f"Detailed_rates_MVT_{H}_{tag}.txt", np.array(details), header=details_header)
     print("Done.")
