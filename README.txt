@@ -130,6 +130,7 @@ Keep the required input files in their respective directories.
 6. NOTES
 --------
 
-- B, P, and NB in file names refer to binomial, Poisson, and negative binomial food distributions, respectively.
+- In the codes and data files, Ef and Es correspond to F (energy gained per food item) and E^ser (within-patch search cost), respectively, in the manuscript. This difference in notation arises because some notations were changed during the revision.
+- B, P, and NB in the file names refer to binomial, Poisson, and negative binomial food distributions, respectively.
 - Some simulations use parallel processing and may require substantial computational time.
 - This archive is provided for peer review and will be made publicly available upon acceptance of the manuscript.
